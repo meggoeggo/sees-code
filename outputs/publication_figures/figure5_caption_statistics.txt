@@ -1,0 +1,2 @@
+Figure 5B: Agreement versus observed edge density, Spearman rho=-0.846, permutation p=9.999e-05.
+Figure 5C: Agreement versus composition-adjusted edge excess, Spearman rho=-0.095, PSU-bootstrap 95% CI -0.480 to 0.289, permutation p=0.5809.

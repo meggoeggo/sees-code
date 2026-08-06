@@ -1,0 +1,4 @@
+panel,analysis,estimate,ci_lower,ci_upper,p_value,statistic
+A,numeric woody-neighbor logistic trend,2.8122958166183376,2.0650617705403356,3.8299134064641387,5.310208900052527e-11,odds ratio per neighbor
+B,agreement vs observed edge density,-0.846010261796661,-0.9452066544982152,-0.6597780644880816,9.999000099990002e-05,Spearman rho
+C,agreement vs edge excess,-0.09478430812396793,-0.47967396827153613,0.28870905515620127,0.5809419058094191,Spearman rho
