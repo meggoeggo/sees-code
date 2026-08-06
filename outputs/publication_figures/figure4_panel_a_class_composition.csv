@@ -1,0 +1,9 @@
+class,reference_count,reference_percentage,worldcover_count,worldcover_percentage,worldcover_minus_reference_percentage_points,paired_psu_bootstrap_ci_lower,paired_psu_bootstrap_ci_upper,bootstrap_resamples,random_seed,estimand_note
+forest,1141,31.694444444444443,2353,65.36111111111111,33.66666666666667,25.47222222222222,42.334722222222204,5000,20260801,"Percentages of the 3,600 sampled SSUs; not area-weighted AOI estimates."
+shrub,524,14.555555555555555,0,0.0,-14.555555555555555,-17.944444444444443,-11.61111111111111,5000,20260801,"Percentages of the 3,600 sampled SSUs; not area-weighted AOI estimates."
+grass,572,15.88888888888889,423,11.75,-4.138888888888889,-8.63888888888889,0.8895833333333244,5000,20260801,"Percentages of the 3,600 sampled SSUs; not area-weighted AOI estimates."
+crop,0,0.0,1,0.027777777777777776,0.027777777777777776,0.0,0.08333333333333333,5000,20260801,"Percentages of the 3,600 sampled SSUs; not area-weighted AOI estimates."
+water,59,1.6388888888888888,3,0.08333333333333333,-1.5555555555555556,-3.6944444444444446,-0.1111111111111111,5000,20260801,"Percentages of the 3,600 sampled SSUs; not area-weighted AOI estimates."
+built,1225,34.02777777777778,771,21.416666666666668,-12.61111111111111,-17.583333333333332,-7.277083333333343,5000,20260801,"Percentages of the 3,600 sampled SSUs; not area-weighted AOI estimates."
+bare,77,2.138888888888889,49,1.3611111111111112,-0.7777777777777777,-3.611111111111111,0.9722222222222222,5000,20260801,"Percentages of the 3,600 sampled SSUs; not area-weighted AOI estimates."
+other,2,0.05555555555555555,0,0.0,-0.05555555555555555,-0.1388888888888889,0.0,5000,20260801,"Percentages of the 3,600 sampled SSUs; not area-weighted AOI estimates."
