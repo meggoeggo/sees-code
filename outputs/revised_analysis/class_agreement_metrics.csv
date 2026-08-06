@@ -1,0 +1,9 @@
+class,reference_count,worldcover_count,producers_agreement,users_agreement,largest_disagreement_destination,largest_disagreement_count
+forest,1141,2353,0.9605609114811569,0.46578835529111773,grass,30
+shrub,524,0,0.0,,forest,308
+grass,572,423,0.3181818181818182,0.4302600472813239,forest,338
+crop,0,1,,0.0,,0
+water,59,3,0.03389830508474576,0.6666666666666666,forest,43
+built,1225,771,0.4881632653061225,0.7756160830090791,forest,530
+bare,77,49,0.06493506493506493,0.10204081632653061,forest,37
+other,2,0,0.0,,forest,1

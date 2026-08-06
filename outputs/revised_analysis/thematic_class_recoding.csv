@@ -1,0 +1,41 @@
+scheme,original_class,recoded_class
+Exact 10-class,forest,forest
+Exact 10-class,shrub,shrub
+Exact 10-class,grass,grass
+Exact 10-class,crop,crop
+Exact 10-class,water,water
+Exact 10-class,wetland,wetland
+Exact 10-class,built,built
+Exact 10-class,bare,bare
+Exact 10-class,snow,snow
+Exact 10-class,other,other
+Broad 5-class,forest,woody vegetation
+Broad 5-class,shrub,woody vegetation
+Broad 5-class,grass,herbaceous/agriculture
+Broad 5-class,crop,herbaceous/agriculture
+Broad 5-class,water,water/wetland
+Broad 5-class,wetland,water/wetland
+Broad 5-class,built,built
+Broad 5-class,bare,sparse/other
+Broad 5-class,snow,sparse/other
+Broad 5-class,other,sparse/other
+Vegetation vs. non-vegetation,forest,vegetation
+Vegetation vs. non-vegetation,shrub,vegetation
+Vegetation vs. non-vegetation,grass,vegetation
+Vegetation vs. non-vegetation,crop,vegetation
+Vegetation vs. non-vegetation,water,non-vegetation
+Vegetation vs. non-vegetation,wetland,vegetation
+Vegetation vs. non-vegetation,built,non-vegetation
+Vegetation vs. non-vegetation,bare,non-vegetation
+Vegetation vs. non-vegetation,snow,non-vegetation
+Vegetation vs. non-vegetation,other,non-vegetation
+Built vs. non-built,forest,non-built
+Built vs. non-built,shrub,non-built
+Built vs. non-built,grass,non-built
+Built vs. non-built,crop,non-built
+Built vs. non-built,water,non-built
+Built vs. non-built,wetland,non-built
+Built vs. non-built,built,built
+Built vs. non-built,bare,non-built
+Built vs. non-built,snow,non-built
+Built vs. non-built,other,non-built
