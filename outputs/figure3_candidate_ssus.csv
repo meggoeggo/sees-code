@@ -1,0 +1,10 @@
+psu,ssu,latitude,longitude,reference_class,worldcover_class,woody_neighbor_count,valid_cardinal_neighbors,psu_forest_share,psu_shrub_share,psu_woody_share,psu_agreement,case_type,worldcover_forest,psu_mean_woody_neighbors,woody_neighbors_within_psu,distance_from_category_center,candidate_type,candidate_rank_within_type
+PSU-01,PSU-01-SSU-023,39.07452653,-77.22145576,built,built,0,4,0.29,0.08,0.37,0.33,matched built,0,1.05,-1.05,0.0,low woody context / matched built,1
+PSU-08,PSU-08-SSU-014,39.07892826,-77.21555347,built,built,0,4,0.14,0.16,0.30000000000000004,0.45,matched built,0,0.7090909090909091,-0.7090909090909091,0.0,low woody context / matched built,2
+PSU-08,PSU-08-SSU-015,39.07892826,-77.21543775,built,built,0,4,0.14,0.16,0.30000000000000004,0.45,matched built,0,0.7090909090909091,-0.7090909090909091,0.0,low woody context / matched built,3
+PSU-01,PSU-01-SSU-015,39.0744367,-77.22122433,built,forest,1,4,0.29,0.08,0.37,0.33,built to forest disagreement,1,1.05,-0.050000000000000044,0.5,moderate woody context / built to forest,1
+PSU-01,PSU-01-SSU-029,39.07452653,-77.22076148,built,forest,1,4,0.29,0.08,0.37,0.33,built to forest disagreement,1,1.05,-0.050000000000000044,0.5,moderate woody context / built to forest,2
+PSU-01,PSU-01-SSU-033,39.07461636,-77.22145576,built,forest,2,4,0.29,0.08,0.37,0.33,built to forest disagreement,1,1.05,0.95,0.5,moderate woody context / built to forest,3
+PSU-02,PSU-02-SSU-053,39.07479603,-77.21566917,built,forest,3,4,0.49,0.04,0.53,0.51,built to forest disagreement,1,1.1333333333333333,1.8666666666666667,0.5,high woody context / built to forest,1
+PSU-03,PSU-03-SSU-082,39.07506552,-77.20999829,built,forest,3,4,0.64,0.06,0.7,0.69,built to forest disagreement,1,0.9375,2.0625,0.5,high woody context / built to forest,2
+PSU-09,PSU-09-SSU-026,39.07901809,-77.20953544,built,forest,3,4,0.32,0.15,0.47,0.38,built to forest disagreement,1,1.275,1.725,0.5,high woody context / built to forest,3
