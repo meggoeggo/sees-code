@@ -1,0 +1,181 @@
+psu,correct_ssus,accuracy,scheme
+PSU-01,33,0.33,Exact 10-class
+PSU-02,51,0.51,Exact 10-class
+PSU-03,69,0.69,Exact 10-class
+PSU-04,54,0.54,Exact 10-class
+PSU-05,96,0.96,Exact 10-class
+PSU-06,65,0.65,Exact 10-class
+PSU-07,37,0.37,Exact 10-class
+PSU-08,45,0.45,Exact 10-class
+PSU-09,38,0.38,Exact 10-class
+PSU-10,49,0.49,Exact 10-class
+PSU-11,36,0.36,Exact 10-class
+PSU-12,70,0.7,Exact 10-class
+PSU-13,83,0.83,Exact 10-class
+PSU-14,91,0.91,Exact 10-class
+PSU-15,76,0.76,Exact 10-class
+PSU-16,20,0.2,Exact 10-class
+PSU-17,72,0.72,Exact 10-class
+PSU-18,41,0.41,Exact 10-class
+PSU-19,26,0.26,Exact 10-class
+PSU-20,38,0.38,Exact 10-class
+PSU-21,76,0.76,Exact 10-class
+PSU-22,44,0.44,Exact 10-class
+PSU-23,26,0.26,Exact 10-class
+PSU-24,37,0.37,Exact 10-class
+PSU-25,45,0.45,Exact 10-class
+PSU-26,14,0.14,Exact 10-class
+PSU-27,70,0.7,Exact 10-class
+PSU-28,70,0.7,Exact 10-class
+PSU-29,71,0.71,Exact 10-class
+PSU-30,28,0.28,Exact 10-class
+PSU-31,18,0.18,Exact 10-class
+PSU-32,43,0.43,Exact 10-class
+PSU-33,44,0.44,Exact 10-class
+PSU-34,61,0.61,Exact 10-class
+PSU-35,59,0.59,Exact 10-class
+PSU-36,87,0.87,Exact 10-class
+PSU-01,33,0.33,Sparse classes combined
+PSU-02,51,0.51,Sparse classes combined
+PSU-03,69,0.69,Sparse classes combined
+PSU-04,54,0.54,Sparse classes combined
+PSU-05,96,0.96,Sparse classes combined
+PSU-06,65,0.65,Sparse classes combined
+PSU-07,37,0.37,Sparse classes combined
+PSU-08,45,0.45,Sparse classes combined
+PSU-09,38,0.38,Sparse classes combined
+PSU-10,49,0.49,Sparse classes combined
+PSU-11,36,0.36,Sparse classes combined
+PSU-12,70,0.7,Sparse classes combined
+PSU-13,83,0.83,Sparse classes combined
+PSU-14,91,0.91,Sparse classes combined
+PSU-15,76,0.76,Sparse classes combined
+PSU-16,20,0.2,Sparse classes combined
+PSU-17,72,0.72,Sparse classes combined
+PSU-18,41,0.41,Sparse classes combined
+PSU-19,26,0.26,Sparse classes combined
+PSU-20,38,0.38,Sparse classes combined
+PSU-21,76,0.76,Sparse classes combined
+PSU-22,44,0.44,Sparse classes combined
+PSU-23,26,0.26,Sparse classes combined
+PSU-24,37,0.37,Sparse classes combined
+PSU-25,45,0.45,Sparse classes combined
+PSU-26,14,0.14,Sparse classes combined
+PSU-27,70,0.7,Sparse classes combined
+PSU-28,70,0.7,Sparse classes combined
+PSU-29,71,0.71,Sparse classes combined
+PSU-30,28,0.28,Sparse classes combined
+PSU-31,18,0.18,Sparse classes combined
+PSU-32,43,0.43,Sparse classes combined
+PSU-33,44,0.44,Sparse classes combined
+PSU-34,61,0.61,Sparse classes combined
+PSU-35,59,0.59,Sparse classes combined
+PSU-36,87,0.87,Sparse classes combined
+PSU-01,39,0.39,Broad 5-class
+PSU-02,55,0.55,Broad 5-class
+PSU-03,74,0.74,Broad 5-class
+PSU-04,62,0.62,Broad 5-class
+PSU-05,97,0.97,Broad 5-class
+PSU-06,70,0.7,Broad 5-class
+PSU-07,46,0.46,Broad 5-class
+PSU-08,55,0.55,Broad 5-class
+PSU-09,51,0.51,Broad 5-class
+PSU-10,59,0.59,Broad 5-class
+PSU-11,47,0.47,Broad 5-class
+PSU-12,76,0.76,Broad 5-class
+PSU-13,83,0.83,Broad 5-class
+PSU-14,92,0.92,Broad 5-class
+PSU-15,79,0.79,Broad 5-class
+PSU-16,43,0.43,Broad 5-class
+PSU-17,79,0.79,Broad 5-class
+PSU-18,41,0.41,Broad 5-class
+PSU-19,56,0.56,Broad 5-class
+PSU-20,53,0.53,Broad 5-class
+PSU-21,79,0.79,Broad 5-class
+PSU-22,55,0.55,Broad 5-class
+PSU-23,46,0.46,Broad 5-class
+PSU-24,51,0.51,Broad 5-class
+PSU-25,54,0.54,Broad 5-class
+PSU-26,35,0.35,Broad 5-class
+PSU-27,72,0.72,Broad 5-class
+PSU-28,71,0.71,Broad 5-class
+PSU-29,71,0.71,Broad 5-class
+PSU-30,41,0.41,Broad 5-class
+PSU-31,36,0.36,Broad 5-class
+PSU-32,58,0.58,Broad 5-class
+PSU-33,56,0.56,Broad 5-class
+PSU-34,63,0.63,Broad 5-class
+PSU-35,59,0.59,Broad 5-class
+PSU-36,87,0.87,Broad 5-class
+PSU-01,65,0.65,Vegetation vs. non-vegetation
+PSU-02,71,0.71,Vegetation vs. non-vegetation
+PSU-03,85,0.85,Vegetation vs. non-vegetation
+PSU-04,85,0.85,Vegetation vs. non-vegetation
+PSU-05,98,0.98,Vegetation vs. non-vegetation
+PSU-06,73,0.73,Vegetation vs. non-vegetation
+PSU-07,55,0.55,Vegetation vs. non-vegetation
+PSU-08,64,0.64,Vegetation vs. non-vegetation
+PSU-09,63,0.63,Vegetation vs. non-vegetation
+PSU-10,88,0.88,Vegetation vs. non-vegetation
+PSU-11,69,0.69,Vegetation vs. non-vegetation
+PSU-12,90,0.9,Vegetation vs. non-vegetation
+PSU-13,94,0.94,Vegetation vs. non-vegetation
+PSU-14,96,0.96,Vegetation vs. non-vegetation
+PSU-15,81,0.81,Vegetation vs. non-vegetation
+PSU-16,65,0.65,Vegetation vs. non-vegetation
+PSU-17,84,0.84,Vegetation vs. non-vegetation
+PSU-18,94,0.94,Vegetation vs. non-vegetation
+PSU-19,72,0.72,Vegetation vs. non-vegetation
+PSU-20,66,0.66,Vegetation vs. non-vegetation
+PSU-21,81,0.81,Vegetation vs. non-vegetation
+PSU-22,72,0.72,Vegetation vs. non-vegetation
+PSU-23,72,0.72,Vegetation vs. non-vegetation
+PSU-24,72,0.72,Vegetation vs. non-vegetation
+PSU-25,77,0.77,Vegetation vs. non-vegetation
+PSU-26,64,0.64,Vegetation vs. non-vegetation
+PSU-27,74,0.74,Vegetation vs. non-vegetation
+PSU-28,77,0.77,Vegetation vs. non-vegetation
+PSU-29,85,0.85,Vegetation vs. non-vegetation
+PSU-30,49,0.49,Vegetation vs. non-vegetation
+PSU-31,63,0.63,Vegetation vs. non-vegetation
+PSU-32,68,0.68,Vegetation vs. non-vegetation
+PSU-33,66,0.66,Vegetation vs. non-vegetation
+PSU-34,79,0.79,Vegetation vs. non-vegetation
+PSU-35,63,0.63,Vegetation vs. non-vegetation
+PSU-36,90,0.9,Vegetation vs. non-vegetation
+PSU-01,66,0.66,Built vs. non-built
+PSU-02,72,0.72,Built vs. non-built
+PSU-03,85,0.85,Built vs. non-built
+PSU-04,85,0.85,Built vs. non-built
+PSU-05,100,1.0,Built vs. non-built
+PSU-06,100,1.0,Built vs. non-built
+PSU-07,100,1.0,Built vs. non-built
+PSU-08,64,0.64,Built vs. non-built
+PSU-09,62,0.62,Built vs. non-built
+PSU-10,88,0.88,Built vs. non-built
+PSU-11,71,0.71,Built vs. non-built
+PSU-12,91,0.91,Built vs. non-built
+PSU-13,85,0.85,Built vs. non-built
+PSU-14,97,0.97,Built vs. non-built
+PSU-15,81,0.81,Built vs. non-built
+PSU-16,64,0.64,Built vs. non-built
+PSU-17,85,0.85,Built vs. non-built
+PSU-18,100,1.0,Built vs. non-built
+PSU-19,72,0.72,Built vs. non-built
+PSU-20,66,0.66,Built vs. non-built
+PSU-21,80,0.8,Built vs. non-built
+PSU-22,75,0.75,Built vs. non-built
+PSU-23,73,0.73,Built vs. non-built
+PSU-24,71,0.71,Built vs. non-built
+PSU-25,93,0.93,Built vs. non-built
+PSU-26,65,0.65,Built vs. non-built
+PSU-27,75,0.75,Built vs. non-built
+PSU-28,76,0.76,Built vs. non-built
+PSU-29,85,0.85,Built vs. non-built
+PSU-30,48,0.48,Built vs. non-built
+PSU-31,65,0.65,Built vs. non-built
+PSU-32,69,0.69,Built vs. non-built
+PSU-33,68,0.68,Built vs. non-built
+PSU-34,73,0.73,Built vs. non-built
+PSU-35,63,0.63,Built vs. non-built
+PSU-36,87,0.87,Built vs. non-built
