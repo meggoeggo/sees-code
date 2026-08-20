@@ -1,0 +1,9 @@
+{
+  "overall_accuracy": 0.5230555555555556,
+  "cluster_bootstrap_ci_lower": 0.4547152777777777,
+  "cluster_bootstrap_ci_upper": 0.5927777777777776,
+  "psu_accuracy_standard_deviation": 0.21755550286167624,
+  "observed_agreement": 0.5230555555555556,
+  "expected_chance_agreement": 0.29900879629629634,
+  "cohens_kappa": 0.31961422351022795
+}
