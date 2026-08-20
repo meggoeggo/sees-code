@@ -1,0 +1,4 @@
+comparison,tree_directed_count,reverse_count,count_difference,tree_directed_to_reverse_ratio,difference_proportion_all_observations,difference_proportion_ci_lower,difference_proportion_ci_upper,bootstrap_replicates,random_seed
+built to tree versus tree to built,530,14,516,37.857142857142854,0.14333333333333334,0.10333333333333333,0.18250694444444435,10000,20260805
+grass to tree versus tree to grass,338,30,308,11.266666666666667,0.08555555555555555,0.058611111111111114,0.1125,10000,20260805
+shrub to tree versus tree to shrub,308,0,308,,0.08555555555555555,0.06221527777777778,0.11000694444444434,10000,20260805

@@ -1,0 +1,20 @@
+original_label,canonical_label
+bare,bare
+bare / sparse vegetation,bare
+built,built
+built-up,built
+crop,crop
+cropland,crop
+forest,forest/tree
+grass,grass
+grassland,grass
+herbaceous wetland,wetland
+other,other
+permanent water bodies,water
+shrub,shrub
+shrubland,shrub
+snow,snow/ice
+snow and ice,snow/ice
+tree cover,forest/tree
+water,water
+wetland,wetland

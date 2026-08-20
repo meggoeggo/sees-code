@@ -1,0 +1,11 @@
+reference_class_canonical,forest/tree,shrub,grass,crop,water,wetland,built,bare,snow/ice,other
+forest/tree,1096,0,30,0,0,0,14,1,0,0
+shrub,308,0,107,1,0,0,102,6,0,0
+grass,338,0,182,0,0,0,44,8,0,0
+crop,0,0,0,0,0,0,0,0,0,0
+water,43,0,7,0,2,0,0,7,0,0
+wetland,0,0,0,0,0,0,0,0,0,0
+built,530,0,75,0,0,0,598,22,0,0
+bare,37,0,21,0,1,0,13,5,0,0
+snow/ice,0,0,0,0,0,0,0,0,0,0
+other,1,0,1,0,0,0,0,0,0,0
