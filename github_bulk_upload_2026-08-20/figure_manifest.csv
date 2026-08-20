@@ -1,0 +1,13 @@
+figure_number,panel,output_filename,source_data_file,analysis_statistic_represented,status
+Figure 1,A-C,,,external assembly,REQUIRES EXTERNAL IMAGERY FROM MEGHNA
+Figure 2,A-G,,,external assembly,REQUIRES EXTERNAL IMAGERY FROM MEGHNA
+Figure 3,candidate table,,figure3_candidate_ssus.csv,representative candidate selection,REQUIRES EXTERNAL IMAGERY FROM MEGHNA
+Figure 4,A,Figure_4_disagreement.png/.pdf,figure4A_class_composition.csv; figure4B_row_normalized_confusion.csv; figure4C_ranked_mismatches.csv,"composition, row-normalized confusion, ranked disagreements",MAIN
+Figure 4,B,Figure_4_disagreement.png/.pdf,figure4A_class_composition.csv; figure4B_row_normalized_confusion.csv; figure4C_ranked_mismatches.csv,"composition, row-normalized confusion, ranked disagreements",MAIN
+Figure 4,C,Figure_4_disagreement.png/.pdf,figure4A_class_composition.csv; figure4B_row_normalized_confusion.csv; figure4C_ranked_mismatches.csv,"composition, row-normalized confusion, ranked disagreements",MAIN
+Figure 5,A,Figure_5_spatial_context.png/.pdf,figure5A_neighbor_summary.csv; figure5BC_psu_values.csv; figure5BC_statistics.csv,built-to-forest neighbor trend; Shannon rho; edge-excess rho,MAIN
+Figure 5,B,Figure_5_spatial_context.png/.pdf,figure5A_neighbor_summary.csv; figure5BC_psu_values.csv; figure5BC_statistics.csv,built-to-forest neighbor trend; Shannon rho; edge-excess rho,MAIN
+Figure 5,C,Figure_5_spatial_context.png/.pdf,figure5A_neighbor_summary.csv; figure5BC_psu_values.csv; figure5BC_statistics.csv,built-to-forest neighbor trend; Shannon rho; edge-excess rho,MAIN
+Figure 6,-,Figure_6_thematic_sensitivity.png/.pdf,figure6_thematic_sensitivity.csv,agreement under four thematic schemes,MAIN
+Figure S1,-,Figure_S1_raw_confusion.png/.pdf,figure4B_raw_confusion.csv,raw confusion counts,SUPPLEMENTARY
+Figure S2,-,Figure_S2_woody_model_robustness.png/.pdf,woody_neighbor_model_robustness.csv,cluster-robust woody-neighbor odds ratios,SUPPLEMENTARY
