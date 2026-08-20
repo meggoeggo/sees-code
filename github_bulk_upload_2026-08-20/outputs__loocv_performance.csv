@@ -1,0 +1,5 @@
+model,predictors,loocv_mae,loocv_rmse,loocv_r_squared
+Shannon only,shannon_diversity,0.10490751321751111,0.12887003090485158,0.6390906145153044
+Edge density only,edge_density,0.09095320194679021,0.11943682311722159,0.6899935020722364
+Shannon + edge density,"shannon_diversity, edge_density",0.08145184610169226,0.10982955487766399,0.7378603243743316
+Spatial + composition controls,"edge_density, forest_share, built_share, grass_share, shrub_share",0.05428733526448496,0.0695460853629601,0.8948910520245467
