@@ -1,0 +1,6 @@
+analysis_sample,woody_neighbor_count,reference_built_ssus,mapped_as_forest,raw_proportion_mapped_as_forest,psu_cluster_bootstrap_ci_lower,psu_cluster_bootstrap_ci_upper,bootstrap_resamples,random_seed
+all reference-built SSUs,0,532,115,0.2161654135338346,0.12262773722627737,0.3797557155773701,5000,20260801
+all reference-built SSUs,1,425,223,0.5247058823529411,0.3788200613578765,0.6769687689885653,5000,20260801
+all reference-built SSUs,2,212,147,0.6933962264150944,0.5756262882511495,0.7990217962184875,5000,20260801
+all reference-built SSUs,3,51,40,0.7843137254901961,0.6341463414634146,0.9019607843137255,5000,20260801
+all reference-built SSUs,4,5,5,1.0,1.0,1.0,5000,20260801

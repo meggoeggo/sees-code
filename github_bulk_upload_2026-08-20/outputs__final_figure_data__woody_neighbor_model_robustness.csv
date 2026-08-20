@@ -1,0 +1,5 @@
+model,model_definition,local_effect_term,coefficient,clustered_standard_error,odds_ratio,odds_ratio_ci_lower,odds_ratio_ci_upper,p_value,n_ssus,n_psus,converged
+Unadjusted clustered model,worldcover_forest ~ woody_neighbor_count,woody_neighbor_count,1.034001166359435,0.15757484817850315,2.8122958166183376,2.0650617705403356,3.8299134064641387,5.310208900052527e-11,1225,32,True
+PSU woody-share adjusted model,worldcover_forest ~ woody_neighbor_count + psu_woody_share,woody_neighbor_count,0.7129092999359292,0.10794399723606349,2.0399173655164873,1.6509369133055463,2.5205462574605253,3.990315860102372e-11,1225,32,True
+Within-PSU centered model,worldcover_forest ~ woody_neighbors_within_psu + psu_mean_woody_neighbors,woody_neighbors_within_psu,0.4784771898298838,0.10493817208611336,1.6136153005053104,1.313640317921025,1.9820907614540642,5.124858849708583e-06,1225,32,True
+Four-valid-neighbor sensitivity,worldcover_forest ~ woody_neighbor_count,woody_neighbor_count,1.0873668690387104,0.19911206247581098,2.9664527212554144,2.007950193922952,4.382500011243463,4.732471594691934e-08,795,32,True
