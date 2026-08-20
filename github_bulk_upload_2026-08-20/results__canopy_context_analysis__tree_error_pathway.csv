@@ -1,0 +1,5 @@
+pathway,reference_class,worldcover_class,count,percentage_of_all_errors,percentage_of_all_errors_ci_lower,percentage_of_all_errors_ci_upper,percentage_of_reference_class,percentage_of_reference_class_ci_lower,percentage_of_reference_class_ci_upper,psus_with_at_least_one_error,total_errors
+built to forest/tree,built,forest/tree,530,30.867792661619102,24.472256495266762,36.504435518515336,43.265306122448976,29.693541350233982,59.58918970687309,26,1717
+grass to forest/tree,grass,forest/tree,338,19.685497961560863,15.851965549693142,23.183772246272248,59.09090909090909,44.65581054853757,73.7706522087838,29,1717
+shrub to forest/tree,shrub,forest/tree,308,17.938264414676762,14.61894145869184,21.144691594937772,58.778625954198475,42.66666666666667,74.89096559096922,31,1717
+combined built/grass/shrub to forest/tree,built/grass/shrub,forest/tree,1176,68.49155503785673,57.05685524233911,78.15970642126653,50.667815596725546,37.51527985908907,64.26833254100308,32,1717

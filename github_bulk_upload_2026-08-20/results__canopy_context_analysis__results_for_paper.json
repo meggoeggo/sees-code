@@ -1,0 +1,282 @@
+{
+  "validation": {
+    "total_paired_observations": 3600,
+    "psu_count": 36,
+    "minimum_observations_per_psu": 100,
+    "maximum_observations_per_psu": 100,
+    "duplicate_psu_ssu_combinations": 0,
+    "paired_csv_rows_missing_coordinates_before_session_join": 3600,
+    "coordinates_recovered_from_session_json": 3600,
+    "reference_label_disagreements_between_csv_and_session_json": 0,
+    "missing": {
+      "reference_labels": 0,
+      "worldcover_labels": 0,
+      "coordinates": 0,
+      "canonical_reference_labels": 0,
+      "canonical_worldcover_labels": 0
+    },
+    "unrecognized_reference_classes": [],
+    "unrecognized_worldcover_classes": [],
+    "expected_36_by_100_structure_present": true,
+    "exclusions": 0
+  },
+  "bootstrap": [
+    {
+      "metric": "overall_accuracy",
+      "estimate": 0.5230555555555556,
+      "psu_cluster_bootstrap_ci_lower": 0.45611111111111113,
+      "psu_cluster_bootstrap_ci_upper": 0.5958333333333333,
+      "bootstrap_replicates": 10000,
+      "random_seed": 20260805
+    },
+    {
+      "metric": "unweighted_cohens_kappa",
+      "estimate": 0.319614223510228,
+      "psu_cluster_bootstrap_ci_lower": 0.2314300959233718,
+      "psu_cluster_bootstrap_ci_upper": 0.40532508482762397,
+      "bootstrap_replicates": 10000,
+      "random_seed": 20260805
+    }
+  ],
+  "class_accuracy": [
+    {
+      "class": "forest/tree",
+      "reference_count": 1141,
+      "worldcover_count": 2353,
+      "correct_count": 1096,
+      "producers_accuracy": 0.9605609114811569,
+      "users_accuracy": 0.46578835529111773
+    },
+    {
+      "class": "shrub",
+      "reference_count": 524,
+      "worldcover_count": 0,
+      "correct_count": 0,
+      "producers_accuracy": 0.0,
+      "users_accuracy": null
+    },
+    {
+      "class": "grass",
+      "reference_count": 572,
+      "worldcover_count": 423,
+      "correct_count": 182,
+      "producers_accuracy": 0.3181818181818182,
+      "users_accuracy": 0.4302600472813239
+    },
+    {
+      "class": "crop",
+      "reference_count": 0,
+      "worldcover_count": 1,
+      "correct_count": 0,
+      "producers_accuracy": null,
+      "users_accuracy": 0.0
+    },
+    {
+      "class": "water",
+      "reference_count": 59,
+      "worldcover_count": 3,
+      "correct_count": 2,
+      "producers_accuracy": 0.03389830508474576,
+      "users_accuracy": 0.6666666666666666
+    },
+    {
+      "class": "built",
+      "reference_count": 1225,
+      "worldcover_count": 771,
+      "correct_count": 598,
+      "producers_accuracy": 0.4881632653061225,
+      "users_accuracy": 0.7756160830090791
+    },
+    {
+      "class": "bare",
+      "reference_count": 77,
+      "worldcover_count": 49,
+      "correct_count": 5,
+      "producers_accuracy": 0.06493506493506493,
+      "users_accuracy": 0.10204081632653061
+    },
+    {
+      "class": "other",
+      "reference_count": 2,
+      "worldcover_count": 0,
+      "correct_count": 0,
+      "producers_accuracy": 0.0,
+      "users_accuracy": null
+    }
+  ],
+  "tree_error_pathways": [
+    {
+      "pathway": "built to forest/tree",
+      "reference_class": "built",
+      "worldcover_class": "forest/tree",
+      "count": 530,
+      "percentage_of_all_errors": 30.867792661619102,
+      "percentage_of_all_errors_ci_lower": 24.472256495266762,
+      "percentage_of_all_errors_ci_upper": 36.504435518515336,
+      "percentage_of_reference_class": 43.265306122448976,
+      "percentage_of_reference_class_ci_lower": 29.693541350233982,
+      "percentage_of_reference_class_ci_upper": 59.58918970687309,
+      "psus_with_at_least_one_error": 26,
+      "total_errors": 1717
+    },
+    {
+      "pathway": "grass to forest/tree",
+      "reference_class": "grass",
+      "worldcover_class": "forest/tree",
+      "count": 338,
+      "percentage_of_all_errors": 19.685497961560863,
+      "percentage_of_all_errors_ci_lower": 15.851965549693142,
+      "percentage_of_all_errors_ci_upper": 23.183772246272248,
+      "percentage_of_reference_class": 59.09090909090909,
+      "percentage_of_reference_class_ci_lower": 44.65581054853757,
+      "percentage_of_reference_class_ci_upper": 73.7706522087838,
+      "psus_with_at_least_one_error": 29,
+      "total_errors": 1717
+    },
+    {
+      "pathway": "shrub to forest/tree",
+      "reference_class": "shrub",
+      "worldcover_class": "forest/tree",
+      "count": 308,
+      "percentage_of_all_errors": 17.938264414676762,
+      "percentage_of_all_errors_ci_lower": 14.61894145869184,
+      "percentage_of_all_errors_ci_upper": 21.144691594937772,
+      "percentage_of_reference_class": 58.778625954198475,
+      "percentage_of_reference_class_ci_lower": 42.66666666666667,
+      "percentage_of_reference_class_ci_upper": 74.89096559096922,
+      "psus_with_at_least_one_error": 31,
+      "total_errors": 1717
+    },
+    {
+      "pathway": "combined built/grass/shrub to forest/tree",
+      "reference_class": "built/grass/shrub",
+      "worldcover_class": "forest/tree",
+      "count": 1176,
+      "percentage_of_all_errors": 68.49155503785673,
+      "percentage_of_all_errors_ci_lower": 57.05685524233911,
+      "percentage_of_all_errors_ci_upper": 78.15970642126653,
+      "percentage_of_reference_class": 50.667815596725546,
+      "percentage_of_reference_class_ci_lower": 37.51527985908907,
+      "percentage_of_reference_class_ci_upper": 64.26833254100308,
+      "psus_with_at_least_one_error": 32,
+      "total_errors": 1717
+    }
+  ],
+  "directional_comparisons": [
+    {
+      "comparison": "built to tree versus tree to built",
+      "tree_directed_count": 530,
+      "reverse_count": 14,
+      "count_difference": 516,
+      "tree_directed_to_reverse_ratio": 37.857142857142854,
+      "difference_proportion_all_observations": 0.14333333333333334,
+      "difference_proportion_ci_lower": 0.10333333333333333,
+      "difference_proportion_ci_upper": 0.18250694444444435,
+      "bootstrap_replicates": 10000,
+      "random_seed": 20260805
+    },
+    {
+      "comparison": "grass to tree versus tree to grass",
+      "tree_directed_count": 338,
+      "reverse_count": 30,
+      "count_difference": 308,
+      "tree_directed_to_reverse_ratio": 11.266666666666667,
+      "difference_proportion_all_observations": 0.08555555555555555,
+      "difference_proportion_ci_lower": 0.058611111111111114,
+      "difference_proportion_ci_upper": 0.1125,
+      "bootstrap_replicates": 10000,
+      "random_seed": 20260805
+    },
+    {
+      "comparison": "shrub to tree versus tree to shrub",
+      "tree_directed_count": 308,
+      "reverse_count": 0,
+      "count_difference": 308,
+      "tree_directed_to_reverse_ratio": null,
+      "difference_proportion_all_observations": 0.08555555555555555,
+      "difference_proportion_ci_lower": 0.06221527777777778,
+      "difference_proportion_ci_upper": 0.11000694444444434,
+      "bootstrap_replicates": 10000,
+      "random_seed": 20260805
+    }
+  ],
+  "regression_diagnostics": {
+    "regression_type": "Binomial logistic GEE with exchangeable working correlation",
+    "formula": "false_tree_assignment ~ surrounding_reference_tree_proportion + C(reference_class_canonical, Treatment(reference='built'))",
+    "modeled_ssus": 2321,
+    "modeled_psus": 36,
+    "false_tree_assignments": 1176,
+    "false_tree_assignment_prevalence": 0.5066781559672555,
+    "converged": true,
+    "dependence_parameter": 0.567389846571109,
+    "warnings": [],
+    "context_25th_percentile": 0.0,
+    "context_75th_percentile": 0.2
+  },
+  "regression_results": [
+    {
+      "term": "Intercept",
+      "coefficient": 0.015109328518672945,
+      "robust_standard_error": 0.24748600390772352,
+      "odds_ratio": 1.0152240514902637,
+      "odds_ratio_ci_lower": 0.6250308154018533,
+      "odds_ratio_ci_upper": 1.649006495882362,
+      "p_value": 0.9513183979776895,
+      "odds_ratio_per_0_10_increase": null
+    },
+    {
+      "term": "C(reference_class_canonical, Treatment(reference='built'))[T.grass]",
+      "coefficient": 0.18390174180549063,
+      "robust_standard_error": 0.12169749828787382,
+      "odds_ratio": 1.201897720994097,
+      "odds_ratio_ci_lower": 0.9468439604663336,
+      "odds_ratio_ci_upper": 1.5256559602696727,
+      "p_value": 0.130753236943482,
+      "odds_ratio_per_0_10_increase": null
+    },
+    {
+      "term": "C(reference_class_canonical, Treatment(reference='built'))[T.shrub]",
+      "coefficient": 0.26564596083952335,
+      "robust_standard_error": 0.1057301174557869,
+      "odds_ratio": 1.3042732131426344,
+      "odds_ratio_ci_lower": 1.060158832144923,
+      "odds_ratio_ci_upper": 1.604597879998484,
+      "p_value": 0.011988218764961624,
+      "odds_ratio_per_0_10_increase": null
+    },
+    {
+      "term": "surrounding_reference_tree_proportion",
+      "coefficient": 2.0718778146350836,
+      "robust_standard_error": 0.4568964810960735,
+      "odds_ratio": 7.939718447637792,
+      "odds_ratio_ci_lower": 3.2426054796414974,
+      "odds_ratio_ci_upper": 19.440887713151426,
+      "p_value": 5.769179380988329e-06,
+      "odds_ratio_per_0_10_increase": 1.2302135613952767
+    }
+  ],
+  "adjusted_predictions": [
+    {
+      "context": "25th percentile",
+      "surrounding_reference_tree_proportion": 0.0,
+      "adjusted_predicted_probability": 0.5299575252844458,
+      "contrast_high_minus_low": 0.10023317241111063
+    },
+    {
+      "context": "75th percentile",
+      "surrounding_reference_tree_proportion": 0.2,
+      "adjusted_predicted_probability": 0.6301906976955565,
+      "contrast_high_minus_low": 0.10023317241111063
+    }
+  ],
+  "leave_one_psu_out_summary": {
+    "coefficient_positive_all_iterations": true,
+    "minimum_coefficient": 1.8490810753317817,
+    "maximum_coefficient": 2.268796762605132,
+    "minimum_odds_ratio": 6.353978011922287,
+    "maximum_odds_ratio": 9.667761201066547,
+    "any_reversal": false
+  },
+  "random_seed": 20260805,
+  "bootstrap_replicates": 10000
+}
